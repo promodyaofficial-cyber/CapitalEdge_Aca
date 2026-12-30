@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nexus AI CapitalEdge Academy — 24-Engine Global Pro + 60% FA AI Bot Dashboard</title>
+  <title>Nexus AI CapitalEdge Academy — 30-Engine Global Pro + 60% FA + Daily AI Coin Picker</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script>
@@ -91,7 +91,7 @@
               <i data-lucide="shield-check" class="w-3 h-3"></i> ZERO-REPAINT (CLOSED CANDLE)
             </span>
           </div>
-          <p class="text-[11px] text-slate-400 leading-tight" data-i18n="subtitle">60% Fundamental (10 Pro Sources) + 40% Technical (24-Engine Global Pro &amp; Deep SMC)</p>
+          <p class="text-[11px] text-slate-400 leading-tight" data-i18n="subtitle">60% Fundamental (11 Pro Sources) + 40% Technical (30-Engine Global Pro &amp; Deep SMC)</p>
         </div>
       </div>
 
@@ -130,6 +130,11 @@
         <button id="btnAutoLockToggle" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30 transition">
           <i data-lucide="bot" class="w-3.5 h-3.5"></i>
           <span id="autoLockBtnText">AI Auto-Lock: ON</span>
+        </button>
+
+        <button id="btnOpenCoinDiscovery" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600/20 hover:bg-emerald-600/35 text-emerald-300 border border-emerald-500/40 transition">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span id="dailyCoinsBtnText">අද හොඳම කොයින් 30</span>
         </button>
 
         <button id="btnAddCoins" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 transition">
@@ -203,13 +208,16 @@
           <button data-filter="SELL" class="wl-filter-btn py-1 rounded-lg text-slate-400 hover:text-rose-400 transition">Sell</button>
         </div>
 
-        <!-- Min Confluence Strictness Slider (out of 14 engines) -->
+        <!-- Min Confluence Strictness Slider (out of 30 engines) -->
         <div class="mb-3 px-2.5 py-2 rounded-xl bg-[#090e1a] border border-slate-800/80">
           <div class="flex items-center justify-between text-[11px] mb-1">
             <span class="text-slate-400" data-i18n="strictnessLabel">AI දැඩි බව (අවම එන්ජින් ගණන)</span>
-            <span id="strictnessVal" class="font-mono font-bold text-sky-400">15 / 24</span>
+            <span id="strictnessVal" class="font-mono font-bold text-sky-400">18 / 30</span>
           </div>
-          <input id="strictnessSlider" type="range" min="12" max="22" value="15" class="w-full accent-sky-500 cursor-pointer h-1.5 bg-slate-800 rounded-lg" />
+          <input id="strictnessSlider" type="range" min="14" max="30" value="18" class="w-full accent-sky-500 cursor-pointer h-1.5 bg-slate-800 rounded-lg" />
+          <div class="text-[9px] text-slate-500 mt-1 leading-tight">
+            සටහන: 18–23/30 වඩාත් ප්‍රායෝගිකයි. 27–30/30 දැමූ විට Oscillators හා Trend එකවර ගැලපෙන කොයින් ඉතා විරල වේ.
+          </div>
         </div>
 
         <!-- Watchlist Items -->
@@ -218,7 +226,7 @@
         <!-- Dual-Layer Engine Active Footer -->
         <div class="mt-3 pt-2.5 border-t border-slate-800/80 flex items-center justify-between text-[10px] text-slate-400">
           <span class="text-sky-400 font-semibold" data-i18n="basicOff">12 Global Indicators: ON</span>
-          <span class="text-emerald-400 font-semibold" data-i18n="advOn">12 Institutional AI: ON</span>
+          <span class="text-emerald-400 font-semibold" data-i18n="advOn">18 Institutional AI: ON</span>
         </div>
       </div>
     </section>
@@ -240,10 +248,10 @@
               </span>
             </div>
             <h2 id="masterVerdictHeadline" class="text-base sm:text-lg font-extrabold text-white mt-1.5 tracking-tight">
-              ANALYZING ALL 24 ENGINES + SMC + 60% FA...
+              ANALYZING ALL 30 ENGINES + SMC + 60% FA...
             </h2>
             <p id="masterVerdictSub" class="text-[11px] text-slate-300 mt-0.5 leading-relaxed">
-              12 Institutional + 12 Global Indicators + Deep SMC + 60% Fundamental Intelligence ඒකාබද්ධ අවසන් තීරණය.
+              18 Institutional + 12 Global Indicators + Deep SMC + 60% Fundamental Intelligence ඒකාබද්ධ අවසන් තීරණය.
             </p>
           </div>
           <div class="flex flex-col items-end gap-1 shrink-0">
@@ -259,8 +267,8 @@
         <!-- 4-System Unified Breakdown Strip -->
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-2.5 text-[11px]">
           <div class="bg-[#090e1a] border border-slate-800 rounded-xl p-2">
-            <div class="text-[9px] uppercase font-bold text-slate-400">12 Institutional</div>
-            <div id="mvInstVal" class="font-mono font-bold text-sky-300 text-xs mt-0.5">-- / 12</div>
+            <div class="text-[9px] uppercase font-bold text-slate-400">18 Institutional</div>
+            <div id="mvInstVal" class="font-mono font-bold text-sky-300 text-xs mt-0.5">-- / 18</div>
           </div>
           <div class="bg-[#090e1a] border border-slate-800 rounded-xl p-2">
             <div class="text-[9px] uppercase font-bold text-slate-400">12 Global Ind.</div>
@@ -289,19 +297,29 @@
           <div class="bg-[#090e1a] border border-emerald-500/25 rounded-lg px-2 py-1.5">
             <span class="text-emerald-400 block text-[9px]">TP1 (40%)</span>
             <b id="mvTp1Price" class="text-emerald-300">--</b>
+            <span id="mvTp1Hold" class="block text-[9px] text-slate-400 font-sans mt-0.5">--</span>
           </div>
           <div class="bg-[#090e1a] border border-emerald-500/25 rounded-lg px-2 py-1.5">
             <span class="text-emerald-400 block text-[9px]">TP2 (35%)</span>
             <b id="mvTp2Price" class="text-emerald-300">--</b>
+            <span id="mvTp2Hold" class="block text-[9px] text-slate-400 font-sans mt-0.5">--</span>
           </div>
           <div class="bg-[#090e1a] border border-teal-500/25 rounded-lg px-2 py-1.5 col-span-2 sm:col-span-1">
             <span class="text-teal-400 block text-[9px]">TP3 (25%)</span>
             <b id="mvTp3Price" class="text-teal-300">--</b>
+            <span id="mvTp3Hold" class="block text-[9px] text-slate-400 font-sans mt-0.5">--</span>
           </div>
         </div>
 
         <!-- 5-Gate Binance / MEXC Pre-Trade Confirmation Strip -->
         <div id="mvConfirmationGates" class="mt-2.5 pt-2.5 border-t border-slate-800/80 flex flex-wrap gap-1.5 text-[10px] font-semibold"></div>
+
+        <!-- Liquidity Sweep & Stop-Hunt Shield + Score Threshold Guide -->
+        <div id="liqSweepGuardBox" class="mt-2.5 p-2.5 rounded-xl bg-[#090e1a] border border-amber-500/35 text-[11px] leading-snug"></div>
+        <div class="mt-2 flex flex-wrap items-center justify-between gap-1.5 text-[10px] text-slate-400">
+          <span>🎯 <b class="text-emerald-300">75%–100% = STRONG Entry</b> • <b class="text-sky-300">65%–74% = NORMAL Entry</b> • <b class="text-slate-400">&lt;65% = WAIT</b></span>
+          <span id="mvBestTfHint" class="text-amber-300 font-semibold">1–2 Day Swing: 1H / 4H Best</span>
+        </div>
       </div>
 
       <!-- Selected Coin Header & Live Chart Card -->
@@ -408,7 +426,7 @@
           <div>
             <h3 class="text-sm font-bold text-white flex items-center gap-2">
               <i data-lucide="globe" class="w-4 h-4 text-amber-400"></i>
-              <span id="faHubTitle">60% Fundamental Intelligence Hub (10 Pro Sources) + 40% TA = 100%</span>
+              <span id="faHubTitle">60% Fundamental Intelligence Hub (11 Pro Sources) + 40% TA = 100%</span>
             </h3>
             <p id="faHubSub" class="text-[11px] text-slate-400 mt-0.5">CoinMarketCap • Alternative.me • CoinDesk • Cointelegraph • TradingView • Rainbow • Forex Factory • Crypto Bubbles • Coinglass • Macro</p>
           </div>
@@ -548,7 +566,7 @@
               <span id="faRoughSignalBadge" class="px-2 py-0.5 rounded-md text-[10px] font-mono font-extrabold bg-slate-800 text-slate-200 border border-slate-700">NEUTRAL</span>
             </div>
             <p id="faRoughSummaryText" class="text-[11px] text-slate-300 mt-1 leading-snug">
-              වෙබ්සයිට් 10ක ෆන්ඩමෙන්ටල් පුවත් සහ F&amp;G මත පදනම්ව දළ දිශාව ගණනය වෙමින් පවතී...
+              වෙබ්සයිට් 11ක ෆන්ඩමෙන්ටල් පුවත් සහ F&amp;G මත පදනම්ව දළ දිශාව ගණනය වෙමින් පවතී...
             </p>
           </div>
           <button id="btnOpenFaStudyPage" class="px-3 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-md shadow-amber-500/20 transition inline-flex items-center gap-1.5 shrink-0">
@@ -622,9 +640,9 @@
           <div>
             <h3 class="text-sm font-bold text-white flex items-center gap-2">
               <i data-lucide="brain-circuit" class="w-4 h-4 text-sky-400"></i>
-              <span data-i18n="methodsTitle">AI 24-Engine Global Pro Confirmation (12 Inst + 12 Indicators)</span>
+              <span data-i18n="methodsTitle">AI 30-Engine Global Pro Confirmation (18 Inst + 12 Indicators)</span>
             </h3>
-            <p id="aiVerdictSummary" class="text-xs text-slate-400 mt-0.5">Evaluating closed candles across 12 institutional + 12 global indicator engines...</p>
+            <p id="aiVerdictSummary" class="text-xs text-slate-400 mt-0.5">Evaluating closed candles across 18 institutional + 12 global indicator engines...</p>
           </div>
           <div class="flex items-center gap-2">
             <div class="w-24 h-2 bg-slate-800 rounded-full overflow-hidden">
@@ -637,12 +655,12 @@
         <!-- Layer Tabs -->
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
           <div class="flex bg-[#090e1a] p-1 rounded-xl border border-slate-800 text-[11px] font-bold">
-            <button data-layer="ALL" class="layer-tab-btn px-3 py-1 rounded-lg bg-sky-600 text-white transition">All 24 Engines</button>
-            <button data-layer="INST" class="layer-tab-btn px-3 py-1 rounded-lg text-slate-400 hover:text-white transition">12 Institutional</button>
+            <button data-layer="ALL" class="layer-tab-btn px-3 py-1 rounded-lg bg-sky-600 text-white transition">All 30 Engines</button>
+            <button data-layer="INST" class="layer-tab-btn px-3 py-1 rounded-lg text-slate-400 hover:text-white transition">18 Institutional</button>
             <button data-layer="TECH" class="layer-tab-btn px-3 py-1 rounded-lg text-slate-400 hover:text-white transition">12 Indicators & Div</button>
           </div>
           <div id="layerSplitBadge" class="text-[11px] font-mono text-slate-300 bg-[#090e1a] px-2.5 py-1 rounded-lg border border-slate-800">
-            Inst: <b class="text-sky-400">0/12</b> • Tech: <b class="text-indigo-400">0/12</b>
+            Inst: <b class="text-sky-400">0/18</b> • Tech: <b class="text-indigo-400">0/12</b>
           </div>
         </div>
 
@@ -701,9 +719,10 @@
         </div>
 
         <div class="rounded-xl p-3 bg-[#090e1a] border border-slate-800/90 text-[11px] text-slate-300 leading-relaxed">
+          <div id="tfRoiForecastBox" class="mb-2.5 p-2.5 rounded-xl bg-indigo-950/40 border border-indigo-500/30 text-[11px] text-slate-200 leading-relaxed"></div>
           <div class="font-bold text-sky-400 mb-1 flex items-center gap-1.5">
             <i data-lucide="info" class="w-3.5 h-3.5"></i>
-            <span data-i18n="howTfWorksTitle">Zero-Repaint විශ්ලේෂණය සහ AI Auto-Lock ක්‍රියා කරන ආකාරය:</span>
+            <span data-i18n="howTfWorksTitle">Zero-Repaint Closed-Candle සහ AI Auto-Lock සරලව තේරුම් ගනිමු:</span>
           </div>
           <p id="howTfWorksBody"></p>
         </div>
@@ -943,7 +962,7 @@
             <i data-lucide="book-open" class="w-3 h-3"></i> NEXUS AI CAPITALEDGE ACADEMY — FUNDAMENTAL MASTERCLASS
           </span>
           <h2 id="faStudyPageTitle" class="text-lg sm:text-2xl font-extrabold text-white">60% Fundamental Intelligence — සම්පූර්ණ අධ්‍යයන පිටුව</h2>
-          <p id="faStudyPageSub" class="text-xs text-slate-400 mt-1">වෙබ්සයිට් 10 මගින් නිවැරදි LONG / SHORT එන්ට්‍රි හඳුනාගන්නා ආකාරය, ආරක්ෂක නීති සහ සජීවී පරීක්ෂණ ලින්ක්.</p>
+          <p id="faStudyPageSub" class="text-xs text-slate-400 mt-1">වෙබ්සයිට් 11 මගින් නිවැරදි LONG / SHORT එන්ට්‍රි හඳුනාගන්නා ආකාරය, ආරක්ෂක නීති සහ සජීවී පරීක්ෂණ ලින්ක්.</p>
         </div>
         <button id="btnBackToDashboard" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sky-600 hover:bg-sky-500 text-white shadow-lg shadow-sky-600/20 transition inline-flex items-center gap-2">
           <i data-lucide="arrow-left" class="w-4 h-4"></i>
@@ -964,6 +983,48 @@
           <span>NEXUS AI Live Dashboard වෙත ආපසු යන්න</span>
         </button>
       </div>
+    </div>
+  </section>
+
+  <!-- DEDICATED DAILY TOP-30 AI COIN DISCOVERY PAGE -->
+  <section id="coinDiscoveryPage" class="hidden flex-1 max-w-[1440px] w-full mx-auto px-3 sm:px-6 py-4 pb-24 lg:pb-10">
+    <div class="bg-[#0f1626] border border-emerald-500/35 rounded-2xl p-4 sm:p-6 shadow-2xl">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-800">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/35 mb-1.5">
+            <i data-lucide="sparkles" class="w-3 h-3"></i> NEXUS AI CAPITALEDGE — DAILY TOP 30 COIN SCANNER
+          </span>
+          <h2 class="text-lg sm:text-2xl font-extrabold text-white">අද දවසේ Analyze කිරීමට සුදුසුම කොයින් 30 (Daily AI Picker)</h2>
+          <p class="text-xs text-slate-400 mt-1">CoinMarketCap Top 20 ආරක්ෂිත Liquidity කොයින් + Live Exchange Momentum Sweet-Spot (+4% සිට +18% / -4% සිට -15%) — FOMO &gt;+35% උගුල් ස්වයංක්‍රීයව ඉවත් කර ඇත.</p>
+        </div>
+        <button id="btnBackFromDiscovery" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sky-600 hover:bg-sky-500 text-white shadow-lg transition inline-flex items-center gap-2">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>ඩෑෂ්බෝඩ් එකට ආපසු යන්න</span>
+        </button>
+      </div>
+
+      <!-- Discovery Controls & Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-between gap-2.5 mb-4">
+        <div class="flex flex-wrap bg-[#090e1a] p-1 rounded-xl border border-slate-800 text-xs font-bold gap-1">
+          <button data-disc-tab="ALL" class="disc-tab-btn px-3 py-1.5 rounded-lg bg-emerald-600 text-white transition">All Best Today (30)</button>
+          <button data-disc-tab="TOP20" class="disc-tab-btn px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">CMC Top 20 (Safest)</button>
+          <button data-disc-tab="SWEET" class="disc-tab-btn px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">Momentum Sweet Spot</button>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnRefreshDiscovery" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 transition inline-flex items-center gap-1.5">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Live Refresh
+          </button>
+          <button id="btnLoadTop20Discovery" class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white transition">
+            ⚡ Load Top 20 &amp; AI Scan
+          </button>
+          <button id="btnApplyDiscoverySelection" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md transition">
+            ✅ Load Selected (<span id="discSelectedCount">0</span>) &amp; AI Scan
+          </button>
+        </div>
+      </div>
+
+      <div id="discoveryStatusLine" class="text-[11px] text-slate-400 mb-3 font-mono">Scanning live Futures liquidity &amp; 24h momentum...</div>
+      <div id="discoveryCoinsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
     </div>
   </section>
 
@@ -988,7 +1049,7 @@
       </button>
       <button data-jump="engine24Section" class="mob-nav-btn flex flex-col items-center justify-center py-1 rounded-lg text-slate-300 hover:text-indigo-300 hover:bg-slate-800/70 transition">
         <i data-lucide="cpu" class="w-4 h-4 mb-0.5 text-indigo-400"></i>
-        <span>24-Eng</span>
+        <span>30-Eng</span>
       </button>
     </div>
   </nav>
@@ -1044,7 +1105,7 @@
     // =========================================================================
     const I18N = {
       si: {
-        subtitle: '60% ෆන්ඩමෙන්ටල් (වෙබ්සයිට් 10) + 40% ටෙක්නිකල් (24-Engine Global Pro & Deep SMC)',
+        subtitle: '60% ෆන්ඩමෙන්ටල් (වෙබ්සයිට් 11) + 40% ටෙක්නිකල් (30-Engine Global Pro & Deep SMC)',
         watchlistLabel: 'තෝරාගත්:',
         validEntriesLabel: 'වලංගු එන්ට්‍රීස්:',
         lockedLabel: 'ලොක් කළ එන්ට්‍රීස්:',
@@ -1054,16 +1115,16 @@
         strictFilterHint: 'Closed-Candle මත පමණක් ගණනය වේ — සිග්නල් වෙනස් නොවේ',
         strictnessLabel: 'AI දැඩි බව (අවම එන්ජින් ගණන)',
         basicOff: '12 Global Indicators: ON',
-        advOn: '12 Institutional AI: ON',
+        advOn: '18 Institutional AI: ON',
         calibrateLabel: 'MEXC / Exchange සැබෑ මිල සමාන කිරීම (Price Sync):',
         btWinRateLabel: '100-Candle Backtest Win Rate',
-        confLevelLabel: '24-Engine කොන්ෆිඩන්ස් මට්ටම',
+        confLevelLabel: '30-Engine කොන්ෆිඩන්ස් මට්ටම',
         lastSyncLabel: 'අවසන් සජීවී යාවත්කාලීනය',
         tp1Rule: 'TP1 වැදුණු විගස Stop Loss එක Entry Price (Breakeven) වෙත ගෙන එන්න.',
         tp2Rule: 'ප්‍රධාන ලාභ කොටස ලබාගෙන SL එක TP1 මට්ටමට ඉහළ දමන්න.',
         tp3Rule: 'ඉතිරි 25% උපරිම 1:5.0 R:R ලාභය සඳහා trend එක සමඟ තබා ගන්න.',
         howTfWorksTitle: 'Zero-Repaint විශ්ලේෂණය සහ AI Auto-Lock ක්‍රියා කරන ආකාරය:',
-        methodsTitle: 'AI 24-Engine Global Pro Confirmation (12 Inst + 12 Indicators)',
+        methodsTitle: 'AI 30-Engine Global Pro Confirmation (18 Inst + 12 Indicators)',
         entryLockTitle: 'Futures Entry Lock',
         noEntryTitle: 'වලංගු එන්ට්‍රි එකක් නැත (NO ENTRY)',
         jumpValidBtn: 'වලංගු එන්ට්‍රි ඇති කොයින් එකකට යන්න →',
@@ -1086,7 +1147,7 @@
         triggerHelper: 'මිල මෙම ට්‍රිගර්/POI මට්ටමට පැමිණි විට එන්ට්‍රි එක ස්වයංක්‍රීයව ක්‍රියාත්මක වේ.',
       },
       en: {
-        subtitle: '60% Fundamental (10 Pro Sources) + 40% Technical (24-Engine Global Pro & Deep SMC)',
+        subtitle: '60% Fundamental (11 Pro Sources) + 40% Technical (30-Engine Global Pro & Deep SMC)',
         watchlistLabel: 'Watchlist:',
         validEntriesLabel: 'Valid Entries:',
         lockedLabel: 'Locked Entries:',
@@ -1096,7 +1157,7 @@
         strictFilterHint: 'Closed-Candle Zero-Repaint Engine — entries never flicker per tick',
         strictnessLabel: 'AI Strictness (Min Engines)',
         basicOff: '12 Global Indicators: ON',
-        advOn: '12 Institutional AI: ON',
+        advOn: '18 Institutional AI: ON',
         calibrateLabel: 'MEXC / Exchange Live Price Sync Calibration:',
         btWinRateLabel: '100-Candle Backtest Win Rate',
         confLevelLabel: '24-Engine Confidence Level',
@@ -1105,7 +1166,7 @@
         tp2Rule: 'Lock in core profit (35%) and trail Stop Loss up to TP1.',
         tp3Rule: 'Let remaining 25% run for maximum 1:5.0 R:R structural target.',
         howTfWorksTitle: 'How Zero-Repaint Closed-Candle Analysis & AI Auto-Lock Work:',
-        methodsTitle: 'AI 24-Engine Global Pro Confirmation (12 Inst + 12 Indicators)',
+        methodsTitle: 'AI 30-Engine Global Pro Confirmation (18 Inst + 12 Indicators)',
         entryLockTitle: 'Futures Entry Lock',
         noEntryTitle: 'No Valid Entry Setup (WAIT)',
         jumpValidBtn: 'Jump to a Valid Entry Coin →',
@@ -1131,36 +1192,36 @@
 
     const TF_PROFILES = {
       '15m': {
-        label: '15M', style: 'Scalping / Fast Intraday', minSl: 0.006, maxSl: 0.015,
+        label: '15M', style: 'Fast Intraday Scalp', minSl: 0.006, maxSl: 0.015,
         holdTp1: { si: 'මිනිත්තු 30 – පැය 2', en: '30 Mins – 2 Hours' },
         holdTp2: { si: 'පැය 2 – පැය 5', en: '2 – 5 Hours' },
         holdTp3: { si: 'පැය 5 – පැය 12', en: '5 – 12 Hours' },
-        explainSi: '15M Closed-Candle විශ්ලේෂණය: සෑම තත්පර 5කටම ලයිව් මිල යාවත්කාලීන වුවද සිග්නල් ගණනය වන්නේ අවසන් වූ (Closed) 15M කැන්ඩල් මත පමණි. එබැවින් වලංගු කොයින් ගණන තත්පරෙන් තත්පරයට වෙනස් නොවේ. AI Auto-Lock මගින් 14-Engine තහවුරු වූ කොයින් ස්වයංක්‍රීයව ලොක් කර දේ.',
-        explainEn: '15M Closed-Candle Engine: Live prices tick every 5s for PnL & TP/SL tracking, while all 14 engines evaluate strictly on confirmed CLOSED 15M candles so signals never flicker. AI Auto-Lock automatically locks qualified setups.',
+        explainSi: 'සරලව කිව්වොත්: සජීවීව හැදෙන 15M කැන්ඩලය උඩ-පහළ යනකොට සිග්නල් එක නිතර වෙනස් වෙනවා (Repaint). ඒ නිසා අපේ 30-Engine පද්ධතිය ගණනය කරන්නේ සම්පූර්ණයෙන් අවසන් වුණු (Closed) කැන්ඩලය මත පමණයි — එවිට එන්ට්‍රිය වෙනස් නොවේ. AI Auto-Lock මගින් එම තහවුරු වූ එන්ට්‍රිය එම මිලටම ස්ථිරව අගුළු දමා ඔබට පෙන්වයි.',
+        explainEn: 'In plain terms: live forming candles flicker and cause false signals (repainting). Our 30-Engine system evaluates strictly on fully CLOSED 15M candles so signals stay rock-solid, and AI Auto-Lock freezes qualified entries automatically.',
       },
       '1h': {
-        label: '1H', style: 'Intraday Swing', minSl: 0.010, maxSl: 0.025,
-        holdTp1: { si: 'පැය 2 – පැය 6', en: '2 – 6 Hours' },
-        holdTp2: { si: 'පැය 6 – පැය 18', en: '6 – 18 Hours' },
-        holdTp3: { si: 'පැය 18 – පැය 36 (දින 1.5)', en: '18 – 36 Hours (1.5 Days)' },
-        explainSi: '1H Closed-Candle විශ්ලේෂණය: පැය 1 කැන්ඩලය සම්පූර්ණයෙන් අවසන් වූ පසු පමණක් 7 Institutional + 7 Technical (RSI, MACD, BB, EMA, Stoch, Div) ගණනය වේ. සජීවී මිල වෙනස් වීම නිසා වලංගු එන්ට්‍රීස් කිසිවිටෙක වෙනස් නොවන අතර, AI Auto-Lock මගින් එන්ට්‍රි ස්ථිරව අගුළු දමා දේ.',
-        explainEn: '1H Closed-Candle Engine: All 14 engines (7 Institutional + 7 Technical Indicators & Divergences) calculate strictly on confirmed CLOSED 1H candles—zero mid-candle repainting or flickering. AI Auto-Lock freezes qualified entries automatically.',
+        label: '1H', style: '⭐ Best 1–1.5 Day Swing', minSl: 0.010, maxSl: 0.025,
+        holdTp1: { si: 'පැය 3 – පැය 8', en: '3 – 8 Hours' },
+        holdTp2: { si: 'පැය 8 – පැය 20', en: '8 – 20 Hours' },
+        holdTp3: { si: 'පැය 20 – පැය 36 (දින 1.5)', en: '20 – 36 Hours (1.5 Days)' },
+        explainSi: 'දින 1 – 1.5 ඇතුළත ඉහළ ලාභ ඉලක්ක සඳහා 1H වඩාත් සුදුසුයි! Zero-Repaint යනු පැය 1 කැන්ඩලය සම්පූර්ණයෙන් අවසන් (Close) වූ පසු පමණක් 30-Engine (18 Institutional + 12 Indicators) ගණනය වීමයි. එම නිසා තත්පර 5න් 5ට මිල වෙනස් වුණත් වලංගු එන්ට්‍රිය මැකෙන්නේ හෝ මාරු වෙන්නේ නැත. AI Auto-Lock ON විට එය ස්වයංක්‍රීයව ලොක් වේ.',
+        explainEn: 'Ideal for 1–1.5 day swing trades! Zero-Repaint calculates all 30 engines strictly on completed 1H candles so entries never flicker mid-candle, and AI Auto-Lock freezes confirmed setups automatically.',
       },
       '4h': {
-        label: '4H', style: 'Multi-Day Swing', minSl: 0.016, maxSl: 0.038,
-        holdTp1: { si: 'පැය 12 – පැය 24', en: '12 – 24 Hours' },
-        holdTp2: { si: 'දින 1 – දින 3', en: '1 – 3 Days' },
-        holdTp3: { si: 'දින 3 – දින 7', en: '3 – 7 Days' },
-        explainSi: '4H Closed-Candle විශ්ලේෂණය: විශාල පැය 4 ව්‍යුහය මත 24-Engine තහවුරු කිරීම සිදුවන නිසා ව්‍යාජ සිග්නල් අවම වේ. 3x–5x Leverage සමඟ දින 1–7 දක්වා TP1–TP3 ඉලක්ක සඳහා ඉතා සුදුසුයි.',
-        explainEn: '4H Closed-Candle Engine: Evaluates 4-hour institutional & indicator alignment with zero mid-candle noise. Ideal for multi-day swings at 3x–5x leverage.',
+        label: '4H', style: '⭐ Best 1–3 Day High-ROI', minSl: 0.016, maxSl: 0.038,
+        holdTp1: { si: 'පැය 12 – පැය 24 (දින 1)', en: '12 – 24 Hours (1 Day)' },
+        holdTp2: { si: 'දින 1 – දින 2.5', en: '1 – 2.5 Days' },
+        holdTp3: { si: 'දින 2.5 – දින 5', en: '2.5 – 5 Days' },
+        explainSi: 'දින 1–2ක් ඇතුළත විශාල මිල චලනයක් (වැඩි ROI) සොයන විට 4H ඉතා ප්‍රබලයි! පැය 4 කැන්ඩලය අවසන් වූ පසු 30-Engine තහවුරු කිරීම සිදුවන නිසා ව්‍යාජ Stop-Hunt අවම වන අතර AI Auto-Lock මගින් එන්ට්‍රිය ස්ථිරව අගුළු දමයි.',
+        explainEn: 'Best for 1–3 day high-conviction swings! All 30 engines evaluate closed 4H candles to filter noise and stop-hunts, with AI Auto-Lock freezing confirmed setups.',
       },
       '1d': {
         label: '1D', style: 'Macro Position Swing', minSl: 0.025, maxSl: 0.060,
         holdTp1: { si: 'දින 2 – දින 5', en: '2 – 5 Days' },
         holdTp2: { si: 'සති 1 – සති 2', en: '1 – 2 Weeks' },
         holdTp3: { si: 'සති 2 – සති 4', en: '2 – 4 Weeks' },
-        explainSi: '1D Closed-Candle විශ්ලේෂණය: දෛනික කැන්ඩල් මත 24-Engine සම්පූර්ණ තහවුරු කිරීම සිදුවන අතර, Spot හෝ 2x–3x Futures සඳහා ඉතා ඉහළ ස්ථාවරත්වයක් ලබා දේ.',
-        explainEn: '1D Closed-Candle Engine: Macro daily candle confirmation across all 14 engines, offering high stability for multi-week swing positions.',
+        explainSi: 'දෛනික (1D) Closed-Candle මත 30-Engine සම්පූර්ණ තහවුරු කිරීම සිදුවන අතර, Spot හෝ 2x–5x Futures සඳහා ඉතා ඉහළ ස්ථාවරත්වයක් ලබා දේ.',
+        explainEn: 'Macro daily closed-candle confirmation across all 30 engines, offering high stability for multi-week swing positions.',
       }
     };
 
@@ -1201,7 +1262,10 @@
       selectedCoinId: 'BTC',
       filter: 'ALL',
       searchQuery: '',
-      minConfluence: 15, // out of 24 engines
+      minConfluence: 18, // out of 30 engines
+      discoveryTab: 'ALL',
+      discoveryList: [],
+      discoverySelected: new Set(),
       timeframe: '1h',
       showZones: true,
       execMode: 'MARKET',
@@ -1290,22 +1354,21 @@
       points += cmcPts;
       pillars.push({ name: 'CoinMarketCap', pts: cmcPts, max: 8, status: cmcStatus, note: cmcNote });
 
-      // 2. Alternative.me Fear & Greed + Historical Trend (8 pts)
+      // 2. Alternative.me Fear & Greed (0-25 BUY, 25-50 SELL, 50-80 BUY, 80-100 SELL) + Historical Sequence (8 pts)
       const fng = fa.fngNow;
-      const fngRising = fa.fngNow >= fa.fngYest && fa.fngYest >= fa.fngWeek;
-      const fngCooling = fa.fngNow < fa.fngYest && fa.fngYest <= fa.fngWeek;
+      const fngSeqUp = fa.fngNow > fa.fngYest && fa.fngYest >= fa.fngWeek && fa.fngWeek >= fa.fngMonth;
+      const fngSeqDown = fa.fngNow < fa.fngYest && fa.fngYest <= fa.fngWeek && fa.fngWeek <= fa.fngMonth;
       let fngBias = 'NEUTRAL';
       let fngNote = `F&G ${fng} (${classifyFng(fng)})`;
-      if (fng <= 25) { fngBias = 'BUY'; fngNote += ' • Extreme Fear Bottom (Contrarian LONG)'; }
-      else if (fng < 46) { fngBias = 'SELL'; fngNote += ' • Fear Zone (SHORT Bias)'; }
-      else if (fng <= 54) { fngBias = 'NEUTRAL'; fngNote += ' • Neutral Consolidation'; }
-      else if (fng < 80) { fngBias = 'BUY'; fngNote += ' • Greed Momentum (LONG Bias)'; }
-      else { fngBias = 'SELL'; fngNote += ' • Extreme Greed Overbought (SHORT Watch)'; }
-      if (fngCooling && fngBias === 'BUY') { fngBias = 'SELL'; fngNote = `F&G ${fa.fngWeek}→${fa.fngYest}→${fng} Cooling (SHORT Signal)`; }
-      if (fngRising && fngBias === 'NEUTRAL') { fngBias = 'BUY'; fngNote += ' • Rising Trend'; }
+      if (fng <= 25) { fngBias = 'BUY'; fngNote += ' • 0–25 Extreme Fear Bottom (Contrarian BUY)'; }
+      else if (fng < 50) { fngBias = 'SELL'; fngNote += ' • 25–50 Fear Zone (SELL Bias)'; }
+      else if (fng <= 80) { fngBias = 'BUY'; fngNote += ' • 50–80 Greed Momentum (BUY Bias)'; }
+      else { fngBias = 'SELL'; fngNote += ' • 80–100 Extreme Greed Overbought (SELL)'; }
+      if (fngSeqDown) { fngBias = 'SELL'; fngNote = `Hist ${fa.fngMonth}→${fa.fngWeek}→${fa.fngYest}→${fng} (Sequential Drop → SELL)`; }
+      else if (fngSeqUp && fng <= 80) { fngBias = 'BUY'; fngNote = `Hist ${fa.fngMonth}→${fa.fngWeek}→${fa.fngYest}→${fng} (Sequential Rise → BUY)`; }
       const fngPts = fngBias === dir ? 8 : fngBias === 'NEUTRAL' ? 4 : 1;
       points += fngPts;
-      pillars.push({ name: 'Alternative.me F&G', pts: fngPts, max: 8, status: fngBias, note: fngNote });
+      pillars.push({ name: 'Alternative.me F&G', pts: fngPts, max: 8, status: fngBias, strong: fngSeqUp || fngSeqDown || fng <= 25 || fng >= 80, note: fngNote });
 
       // 3. Forex Factory USD Red Folder (8 pts + Hard Guard)
       let ffPts = 6, ffStatus = 'NEUTRAL', ffNote = 'No Active USD Red Folder (<30m Clear)';
@@ -1404,7 +1467,7 @@
       pillars.push({ name: 'Trump/BlackRock/Musk', pts: macPts, max: 4, status: macStatus, note: macNote });
 
       const faPoints = Math.min(60, Math.max(0, Math.round(points)));
-      const taPoints = Math.min(40, Math.max(0, Math.round((ta.aligned / 24) * 40)));
+      const taPoints = Math.min(40, Math.max(0, Math.round((ta.aligned / 30) * 40)));
       const compositeScore = Math.min(100, taPoints + faPoints);
 
       let finalSignal = ta.signal;
@@ -1446,15 +1509,22 @@
             ? `🔴 ${faSellPillars}/9 Fundamental pillars favor SHORT — look for supply/resistance rejections.`
             : `⚪ Mixed Fundamental bias (LONG ${faBuyPillars} vs SHORT ${faSellPillars}) — wait for strong 24-Engine TA confirmation.`;
 
-      const tier = compositeScore >= 80 ? 'ELITE A+' : compositeScore >= 65 ? 'STRONG A' : 'MODERATE B';
+      const isStrong = compositeScore >= 75 && ta.aligned >= 20 && faPoints >= 40;
+      const signalStrength = finalSignal === 'BUY'
+        ? (isStrong ? 'STRONG_LONG' : 'NORMAL_LONG')
+        : finalSignal === 'SELL'
+          ? (isStrong ? 'STRONG_SHORT' : 'NORMAL_SHORT')
+          : 'WAIT';
+      const tier = isStrong ? 'STRONG A+' : compositeScore >= 65 ? 'NORMAL A' : 'MODERATE B';
       return {
         ...ta,
         signal: finalSignal,
+        signalStrength,
         taPoints,
         faPoints,
         compositeScore,
         score: compositeScore,
-        taPct: Math.round((ta.aligned / 24) * 100),
+        taPct: Math.round((ta.aligned / 30) * 100),
         faPct: Math.round((faPoints / 60) * 100),
         tier,
         faPillars: pillars,
@@ -2080,7 +2150,62 @@
       else if (mfiVal >= 83) { mfiDir = 'SELL'; mfiNote = `MFI ${mfiVal.toFixed(0)} — Overheated Distribution`; }
       results.push({ layer: 'TECH', key: 'MFI', name: 'MFI / OBV Flow', full: 'Money Flow & Liquidity', status: mfiDir, note: mfiNote });
 
-      // Tally Dual-Layer Confluence
+      // 25. Liquidity Sweep & Stop-Hunt Radar (INST #13)
+      const liqAboveCandidates = highs.filter(h => h.price > price * 1.001).map(h => h.price);
+      const liqBelowCandidates = lows.filter(l => l.price < price * 0.999).map(l => l.price);
+      const liqAbovePrice = liqAboveCandidates.length ? Math.min(...liqAboveCandidates) : recentHigh;
+      const liqBelowPrice = liqBelowCandidates.length ? Math.max(...liqBelowCandidates) : recentLow;
+      const liqAbovePct = Math.max(0, ((liqAbovePrice - price) / Math.max(1e-9, price)) * 100);
+      const liqBelowPct = Math.max(0, ((price - liqBelowPrice) / Math.max(1e-9, price)) * 100);
+      const sweptLowRecently = candles.slice(-4).some(c => c.low <= liqBelowPrice * 1.002 && c.close > liqBelowPrice);
+      const sweptHighRecently = candles.slice(-4).some(c => c.high >= liqAbovePrice * 0.998 && c.close < liqAbovePrice);
+      let liqSwDir = 'NEUTRAL', liqSwNote = `Above Liq +${liqAbovePct.toFixed(2)}% | Below Liq -${liqBelowPct.toFixed(2)}%`;
+      if (sweptLowRecently) { liqSwDir = 'BUY'; liqSwNote = 'Sell-Side Liquidity Swept Below → Reversal LONG'; }
+      else if (sweptHighRecently) { liqSwDir = 'SELL'; liqSwNote = 'Buy-Side Liquidity Swept Above → Reversal SHORT'; }
+      results.push({ layer: 'INST', key: 'LIQSWEEP', name: 'Liquidity Sweep Radar', full: 'Stop-Hunt & Pool Tracker', status: liqSwDir, note: liqSwNote });
+
+      // 26. Fibonacci OTE (0.618 - 0.786 Optimal Trade Entry) (INST #14)
+      const oteSpan = Math.max(1e-9, rangeHigh - rangeLow);
+      const oteRatio = (price - rangeLow) / oteSpan;
+      let oteDir = 'NEUTRAL', oteNote = `Fib Zone ${(oteRatio * 100).toFixed(1)}% (Outside OTE)`;
+      if (oteRatio >= 0.214 && oteRatio <= 0.382) { oteDir = 'BUY'; oteNote = 'Bullish ICT OTE Discount (0.618–0.786 Retrace)'; }
+      else if (oteRatio >= 0.618 && oteRatio <= 0.786) { oteDir = 'SELL'; oteNote = 'Bearish ICT OTE Premium (0.618–0.786 Retrace)'; }
+      results.push({ layer: 'INST', key: 'FIBOTE', name: 'Fibonacci OTE (0.618)', full: 'Optimal Trade Entry Zone', status: oteDir, note: oteNote });
+
+      // 27. Breaker & Mitigation Block (INST #15)
+      let brkDir = 'NEUTRAL', brkNote = 'No flipped Breaker Block retest';
+      if (price > smcData.bearOB.high && last.close >= last.open) { brkDir = 'BUY'; brkNote = 'Bullish Breaker Flip (Failed Bear OB → Support)'; }
+      else if (price < smcData.bullOB.low && last.close <= last.open) { brkDir = 'SELL'; brkNote = 'Bearish Breaker Flip (Failed Bull OB → Resistance)'; }
+      results.push({ layer: 'INST', key: 'BREAKER', name: 'Breaker / Mitigation', full: 'Flipped Institutional Block', status: brkDir, note: brkNote });
+
+      // 28. Impulse vs Correction Wave Ratio (INST #16)
+      const prev6 = candles.slice(-7, -1);
+      const netMove6 = last.close - (prev6[0] ? prev6[0].open : last.open);
+      const totalPath6 = prev6.reduce((s, c) => s + Math.abs(c.close - c.open), Math.abs(last.close - last.open));
+      const efficiency = Math.abs(netMove6) / Math.max(1e-9, totalPath6);
+      let impDir = 'NEUTRAL', impNote = `Correction / Choppy Wave (${(efficiency * 100).toFixed(0)}% Eff.)`;
+      if (efficiency >= 0.48 && netMove6 > 0) { impDir = 'BUY'; impNote = `Bullish Impulse Drive (${(efficiency * 100).toFixed(0)}% Efficiency)`; }
+      else if (efficiency >= 0.48 && netMove6 < 0) { impDir = 'SELL'; impNote = `Bearish Impulse Drive (${(efficiency * 100).toFixed(0)}% Efficiency)`; }
+      results.push({ layer: 'INST', key: 'IMPULSE', name: 'Impulse vs Correction', full: 'Wave Drive Efficiency', status: impDir, note: impNote });
+
+      // 29. FVG / Fill-Balance Magnet (INST #17)
+      let fvgDir = 'NEUTRAL', fvgNote = 'Fair Value Gap balanced / mitigated';
+      const fvgObj = smcData && (smcData.activeFvg || smcData.fvg);
+      if (fvgObj && !fvgObj.isFilled && fvgObj.type === 'BULLISH' && price >= fvgObj.low) {
+        fvgDir = 'BUY'; fvgNote = `Bullish FVG Magnet (${fvgObj.filledPct}% filled) → Support`;
+      } else if (fvgObj && !fvgObj.isFilled && fvgObj.type === 'BEARISH' && price <= fvgObj.high) {
+        fvgDir = 'SELL'; fvgNote = `Bearish FVG Magnet (${fvgObj.filledPct}% filled) → Resistance`;
+      }
+      results.push({ layer: 'INST', key: 'FVGMAG', name: 'FVG / Fill-Balance', full: 'Imbalance Magnet Engine', status: fvgDir, note: fvgNote });
+
+      // 30. HTF EMA-100 Macro Trend Alignment (INST #18)
+      const ema100Pre = calcEMA(closes, Math.min(100, Math.max(25, closes.length - 2)));
+      const ema100Now = ema100Pre[ema100Pre.length - 1];
+      const htfDir = price > ema100Now * 1.001 ? 'BUY' : price < ema100Now * 0.999 ? 'SELL' : 'NEUTRAL';
+      const htfNote = htfDir === 'BUY' ? 'Price Above HTF EMA-100 (Institutional Bull Trend)' : htfDir === 'SELL' ? 'Price Below HTF EMA-100 (Institutional Bear Trend)' : 'Testing HTF EMA-100 Equilibrium';
+      results.push({ layer: 'INST', key: 'HTFTREND', name: 'HTF Macro EMA-100', full: 'Higher-TF Trend Filter', status: htfDir, note: htfNote });
+
+      // Tally Dual-Layer Confluence (30 Engines: 18 Institutional + 12 Global Indicators)
       const buyCount = results.filter(r => r.status === 'BUY').length;
       const sellCount = results.filter(r => r.status === 'SELL').length;
       const dominantDir = buyCount >= sellCount ? 'BUY' : 'SELL';
@@ -2090,10 +2215,11 @@
       const instAligned = results.filter(r => r.layer === 'INST' && r.status === dominantDir).length;
       const techAligned = results.filter(r => r.layer === 'TECH' && r.status === dominantDir).length;
 
-      // Strict 24-Engine Global Validation: Total >= minConfluence AND Institutional >= 7/12 AND low conflict
-      const isValid = aligned >= minConfluence && instAligned >= 7 && opposing <= 4;
+      // Strict 30-Engine Validation: Total >= minConfluence AND Institutional >= 9/18 AND low conflict
+      const minInstReq = Math.min(18, Math.max(9, Math.round(minConfluence * 0.55)));
+      const isValid = aligned >= minConfluence && instAligned >= minInstReq && opposing <= 6;
       const signal = isValid ? dominantDir : 'WAIT';
-      const score = Math.round((aligned / 24) * 100);
+      const score = Math.round((aligned / 30) * 100);
 
       const triggerPrice = signal === 'BUY'
         ? Math.min(price * 0.995, Math.max(recentLow * 1.003, msnrMid))
@@ -2151,8 +2277,16 @@
         poiHigh,
         msnrLevel: msnrMid,
         smcData,
-        waitReasonSi: `${tfProf.label} Closed-Candle: එන්ජින් 24න් ${aligned}ක් පමණක් ගැලපේ (Institutional ${instAligned}/12, Indicators ${techAligned}/12; අවමය ${minConfluence}/24 අවශ්‍යයි).`,
-        waitReasonEn: `${tfProf.label} Closed-Candle: Only ${aligned}/24 engines aligned (Inst ${instAligned}/12, Tech ${techAligned}/12; min ${minConfluence}/24 required).`,
+        liqSweep: {
+          abovePrice: liqAbovePrice,
+          abovePct: liqAbovePct,
+          belowPrice: liqBelowPrice,
+          belowPct: liqBelowPct,
+          sweptLowRecently,
+          sweptHighRecently,
+        },
+        waitReasonSi: `${tfProf.label} Closed-Candle: එන්ජින් 30න් ${aligned}ක් පමණක් ගැලපේ (Institutional ${instAligned}/18, Indicators ${techAligned}/12; අවමය ${minConfluence}/30 අවශ්‍යයි).`,
+        waitReasonEn: `${tfProf.label} Closed-Candle: Only ${aligned}/30 engines aligned (Inst ${instAligned}/18, Tech ${techAligned}/12; min ${minConfluence}/30 required).`,
       };
     }
 
@@ -2540,6 +2674,19 @@
       document.getElementById('holdTp2').textContent = isSi ? prof.holdTp2.si : prof.holdTp2.en;
       document.getElementById('holdTp3').textContent = isSi ? prof.holdTp3.si : prof.holdTp3.en;
       document.getElementById('howTfWorksBody').textContent = isSi ? prof.explainSi : prof.explainEn;
+
+      const roiBox = document.getElementById('tfRoiForecastBox');
+      const coin = getSelectedCoin();
+      if (roiBox && coin && coin.analysis) {
+        const lev = parseFloat(document.getElementById('leverageInput')?.value) || 5;
+        const slPct = (coin.analysis.slDistPct || 0.015) * 100;
+        const tp1Pct = slPct * 1.5, tp2Pct = slPct * 3.0, tp3Pct = slPct * 5.0;
+        const r1 = Math.round(tp1Pct * lev), r2 = Math.round(tp2Pct * lev), r3 = Math.round(tp3Pct * lev);
+        const liqDist = (100 / Math.max(1, lev)).toFixed(1);
+        roiBox.innerHTML = isSi
+          ? `📈 <b>${coin.pair} (${prof.label}) අපේක්ෂිත ගමනාන්ත සහ ROI (${lev}x Leverage):</b> TP1 (+${tp1Pct.toFixed(2)}% ≈ <b class="text-emerald-300">+${r1}% ROI</b>) • TP2 (+${tp2Pct.toFixed(2)}% ≈ <b class="text-emerald-300">+${r2}% ROI</b>) • TP3 (+${tp3Pct.toFixed(2)}% ≈ <b class="text-teal-300">+${r3}% ROI</b>). <span class="text-amber-300">⚠️ ${lev}x හිදී ~${liqDist}% ප්‍රතිවිරුද්ධ චලනයකින් Liquidation විය හැකි බැවින් අනිවාර්යයෙන් Stop Loss යොදන්න.</span>`
+          : `📈 <b>${coin.pair} (${prof.label}) Expected Move &amp; Est. ROI (${lev}x):</b> TP1 (+${tp1Pct.toFixed(2)}% ≈ <b class="text-emerald-300">+${r1}% ROI</b>) • TP2 (+${tp2Pct.toFixed(2)}% ≈ <b class="text-emerald-300">+${r2}% ROI</b>) • TP3 (+${tp3Pct.toFixed(2)}% ≈ <b class="text-teal-300">+${r3}% ROI</b>). <span class="text-amber-300">⚠️ At ${lev}x, a ~${liqDist}% adverse move risks liquidation — always use a hard Stop Loss.</span>`;
+      }
     }
 
     function renderWatchlist() {
@@ -2568,11 +2715,16 @@
         const isSel = c.id === state.selectedCoinId;
         const sig = c.analysis.signal;
         const hasLock = state.lockedEntries.some(e => e.coinId === c.id && e.status !== 'CLOSED');
-        const sigBadge = sig === 'BUY'
-          ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">LONG</span>`
-          : sig === 'SELL'
-            ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30">SHORT</span>`
-            : `<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-400 border border-slate-700">WAIT</span>`;
+        const st = c.analysis.signalStrength || 'WAIT';
+        const sigBadge = st === 'STRONG_LONG'
+          ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-emerald-500/30 text-emerald-300 border border-emerald-400/50">STRONG LONG</span>`
+          : st === 'NORMAL_LONG'
+            ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">NORMAL LONG</span>`
+            : st === 'STRONG_SHORT'
+              ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-rose-500/30 text-rose-300 border border-rose-400/50">STRONG SHORT</span>`
+              : st === 'NORMAL_SHORT'
+                ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-rose-500/15 text-rose-400 border border-rose-500/30">NORMAL SHORT</span>`
+                : `<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-slate-800 text-slate-400 border border-slate-700">WAIT</span>`;
 
         const lockTag = hasLock
           ? `<span class="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[9px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">🔒 LOCKED</span>`
@@ -2628,16 +2780,23 @@
       document.getElementById('selectedCoinConfluence').textContent = `100% Composite: ${score}% (TA ${coin.analysis.taPoints || 0}/40 + FA ${coin.analysis.faPoints || 0}/60)`;
 
       document.getElementById('btWinRateVal').textContent = `${btWinRate}%`;
-      document.getElementById('confLevelVal').textContent = `${score}% (${aligned}/24)`;
+      document.getElementById('confLevelVal').textContent = `${score}% (${aligned}/30)`;
       document.getElementById('lastSyncVal').textContent = state.lastSync;
-      document.getElementById('layerSplitBadge').innerHTML = `Inst: <b class="text-sky-400">${instAligned || 0}/12</b> • Tech: <b class="text-indigo-400">${techAligned || 0}/12</b>`;
+      document.getElementById('layerSplitBadge').innerHTML = `Inst: <b class="text-sky-400">${instAligned || 0}/18</b> • Tech: <b class="text-indigo-400">${techAligned || 0}/12</b>`;
 
       const badge = document.getElementById('selectedSignalBadge');
-      if (signal === 'BUY') {
-        badge.textContent = state.lang === 'si' ? 'LONG / BUY තහවුරුයි' : 'LONG / BUY CONFIRMED';
+      const st = coin.analysis.signalStrength || 'WAIT';
+      if (st === 'STRONG_LONG') {
+        badge.textContent = state.lang === 'si' ? '🔥 STRONG LONG තහවුරුයි' : '🔥 STRONG LONG';
+        badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-500/30 text-emerald-300 border border-emerald-400/60';
+      } else if (st === 'NORMAL_LONG') {
+        badge.textContent = state.lang === 'si' ? '✅ NORMAL LONG තහවුරුයි' : '✅ NORMAL LONG';
         badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/40';
-      } else if (signal === 'SELL') {
-        badge.textContent = state.lang === 'si' ? 'SHORT / SELL තහවුරුයි' : 'SHORT / SELL CONFIRMED';
+      } else if (st === 'STRONG_SHORT') {
+        badge.textContent = state.lang === 'si' ? '🔥 STRONG SHORT තහවුරුයි' : '🔥 STRONG SHORT';
+        badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-rose-500/30 text-rose-300 border border-rose-400/60';
+      } else if (st === 'NORMAL_SHORT') {
+        badge.textContent = state.lang === 'si' ? '🔻 NORMAL SHORT තහවුරුයි' : '🔻 NORMAL SHORT';
         badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-500/20 text-rose-400 border border-rose-500/40';
       } else {
         badge.textContent = state.lang === 'si' ? 'NO ENTRY — රැඳී සිටින්න' : 'NO ENTRY — WAIT';
@@ -3320,8 +3479,8 @@
       const isSi = state.lang === 'si';
 
       document.getElementById('faHubTitle').textContent = isSi
-        ? '60% Fundamental Intelligence Hub (වෙබ්සයිට් 10) + 40% TA = 100%'
-        : '60% Fundamental Intelligence Hub (10 Pro Sources) + 40% TA = 100%';
+        ? '60% Fundamental Intelligence Hub (වෙබ්සයිට් 11) + 40% TA = 100%'
+        : '60% Fundamental Intelligence Hub (11 Pro Sources) + 40% TA = 100%';
       document.getElementById('faAutoCoinTitle').textContent = isSi
         ? `${coin.pair} ස්වයංක්‍රීය ෆන්ඩමෙන්ටල් රේඩාර්`
         : `${coin.pair} Auto Fundamental Radar`;
@@ -3448,13 +3607,14 @@
 
       const grid = document.getElementById('faPillarsGrid');
       grid.innerHTML = (a.faPillars || []).map(p => {
+        const isStr = p.strong || p.pts >= p.max;
         const badge = p.status === 'BUY'
-          ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-500/20 text-emerald-300">LONG</span>'
+          ? (isStr ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-emerald-500/30 text-emerald-200 border border-emerald-400/40">STRONG LONG</span>' : '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-500/20 text-emerald-300">LONG</span>')
           : p.status === 'SELL'
-            ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-rose-500/20 text-rose-300">SHORT</span>'
+            ? (isStr ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-rose-500/30 text-rose-200 border border-rose-400/40">STRONG SHORT</span>' : '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-rose-500/20 text-rose-300">SHORT</span>')
             : p.status === 'BLOCK'
               ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-rose-600/30 text-rose-200">BLOCK</span>'
-              : '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-slate-800 text-slate-400">NEUT</span>';
+              : '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-slate-800 text-slate-400">NEUTRAL</span>';
         return `
           <div class="bg-[#090e1a] border border-slate-800/90 rounded-xl p-2 flex flex-col justify-between gap-1">
             <div class="flex items-center justify-between gap-1">
@@ -3481,14 +3641,14 @@
           ['3. Alternative.me + BTC Rainbow', 'F&G 50–80 Greed / 0–25 Extreme Fear (Support) + Rainbow Blue/Green = Macro LONG. F&G අඩුවෙමින් පවතී නම් (64→63→55) SHORT.'],
           ['4. TradingView BTC.D + Coinglass', 'BTC↑ + BTC.D↓ = Altcoin LONG; BTC↓ + BTC.D↑ = Altcoin SHORT. Coinglass Liq 0.85 Sweep සහ >75% Retail Trap පරීක්ෂා කරන්න.'],
           ['5. CoinDesk / Cointelegraph + Macro', 'Positive News + BlackRock ETF Inflow = 4H Demand හිදී LONG. Negative News / ETF Outflow = 4H Supply හිදී SHORT (Sponsored මඟහරින්න).'],
-          ['6. 24-Engine TA + Deep SMC Entry', 'ඉහත 60% FA තහවුරු වූ පසු 40% TA (Closed-Candle 15+/24 + Valid OB/FVG) ගැලපී Composite 70%+ වූ විට පමණක් එන්ට්‍රිය ලොක් කරන්න.'],
+          ['6. 30-Engine TA + Deep SMC + S2F Entry', 'ඉහත 60% FA (Plan B S2F Macro ඇතුළුව) තහවුරු වූ පසු 40% TA (Closed-Candle 18+/30 + Valid OB/FVG) ගැලපී Composite 75%+ (STRONG) හෝ 65–74% (NORMAL) වූ විට එන්ට්‍රිය ලොක් කරන්න.'],
         ] : [
           ['1. Crypto Bubbles + CoinMarketCap', 'Pick Top 50–100 Binance/MEXC coins. Target +6% to +18% (LONG) or -5% to -12% (SHORT); skip >+35% / <-30% traps.'],
           ['2. Forex Factory USD Red Folder', 'Wait 15–30m after CPI/FOMC/NFP/GDP. Actual RED (weak USD) favors Crypto LONG; Actual GREEN favors SHORT.'],
           ['3. Alternative.me + BTC Rainbow', 'F&G 50–80 / 0–25 Contrarian + Rainbow Blue/Green = Macro LONG. Sequential F&G drop (e.g. 64→63→55) warns SHORT.'],
           ['4. TradingView BTC.D + Coinglass', 'BTC↑ + BTC.D↓ = Alt LONG; BTC↓ + BTC.D↑ = Alt SHORT. Confirm Coinglass 0.85 Liq Sweep & avoid >75% crowded Long traps.'],
           ['5. CoinDesk / Cointelegraph + Macro', 'Positive News + BlackRock IBIT Inflows = 4H Demand LONG. Negative News / Outflows = 4H Supply SHORT (skip sponsored posts).'],
-          ['6. 24-Engine TA + Deep SMC Entry', 'Once 60% FA aligns, confirm 40% TA (Closed-Candle 15+/24 + Valid OB/FVG) and lock entries when Composite ≥ 70%.'],
+          ['6. 30-Engine TA + Deep SMC + S2F Entry', 'Once 60% FA (incl. Plan B S2F Macro) aligns, confirm 40% TA (Closed-Candle 18+/30 + Valid OB/FVG) and lock STRONG (75%+) or NORMAL (65–74%) entries.'],
         ];
         document.getElementById('faPlaybookSteps').innerHTML = steps.map(([t, d]) => `
           <div class="bg-[#0f1626] border border-slate-800 rounded-lg p-2">
@@ -3572,15 +3732,28 @@
       }
 
       const sd = ta.smcData;
+      const prof = TF_PROFILES[state.timeframe] || TF_PROFILES['1h'];
+      const ls = ta.liqSweep;
+      const stLabel = ta.signalStrength === 'STRONG_LONG' ? '🔥 STRONG LONG'
+        : ta.signalStrength === 'NORMAL_LONG' ? '✅ NORMAL LONG'
+        : ta.signalStrength === 'STRONG_SHORT' ? '🔥 STRONG SHORT'
+        : ta.signalStrength === 'NORMAL_SHORT' ? '🔻 NORMAL SHORT'
+        : '⏳ WAIT';
+      const liqLine = ls
+        ? `Above Liq: $${fmtPrice(ls.abovePrice, targetCoin.decimals)} (+${ls.abovePct.toFixed(1)}%) | Below Liq: $${fmtPrice(ls.belowPrice, targetCoin.decimals)} (-${ls.belowPct.toFixed(1)}%)`
+        : '';
       return isSi
-        ? `<b>📊 ${targetCoin.pair} සම්පූර්ණ AI විශ්ලේෂණය (${state.timeframe.toUpperCase()}):</b><br/>
-           • <b>100% Composite:</b> <b class="text-amber-300">${ta.compositeScore}%</b> (TA ${ta.taPoints}/40 [${ta.aligned}/24 Engines] + FA ${ta.faPoints}/60 [${ta.faPct}%])<br/>
-           • <b>තීරණය:</b> <b>${ta.signal === 'BUY' ? '🟢 LONG / BUY' : ta.signal === 'SELL' ? '🔴 SHORT / SELL' : '⏸️ WAIT'}</b> — ${ta.signal === 'WAIT' ? ta.waitReasonSi : ta.tier}<br/>
+        ? `<b>📊 ${targetCoin.pair} සම්පූර්ණ 30-Engine + FA විශ්ලේෂණය (${prof.label}):</b><br/>
+           • <b>තීරණය:</b> <b>${stLabel}</b> (${ta.compositeScore}% Composite | 75%+ = Strong)<br/>
+           • <b>එන්ජින් 30:</b> <b>${ta.aligned}/30</b> (Inst ${ta.instAligned}/18 + Tech ${ta.techAligned}/12) + <b>FA ${ta.faPoints}/60</b><br/>
+           • <b>Holding Time (${prof.label}):</b> TP1 ${prof.holdTp1.si} | TP2 ${prof.holdTp2.si}<br/>
+           • <b>Liquidity Zones:</b> ${liqLine}<br/>
            • <b>Deep SMC:</b> Bull OB $${fmtPrice(sd.bullOB.low, targetCoin.decimals)}–$${fmtPrice(sd.bullOB.high, targetCoin.decimals)} | Bear OB $${fmtPrice(sd.bearOB.low, targetCoin.decimals)}–$${fmtPrice(sd.bearOB.high, targetCoin.decimals)}`
-        : `<b>📊 ${targetCoin.pair} Full AI Breakdown (${state.timeframe.toUpperCase()}):</b><br/>
-           • <b>100% Composite:</b> <b class="text-amber-300">${ta.compositeScore}%</b> (TA ${ta.taPoints}/40 [${ta.aligned}/24 Engines] + FA ${ta.faPoints}/60 [${ta.faPct}%])<br/>
-           • <b>Status:</b> <b>${ta.signal}</b> — ${ta.signal === 'WAIT' ? ta.waitReasonEn : ta.tier}<br/>
-           • <b>Deep SMC:</b> Bull OB $${fmtPrice(sd.bullOB.low, targetCoin.decimals)}–$${fmtPrice(sd.bullOB.high, targetCoin.decimals)} | Bear OB $${fmtPrice(sd.bearOB.low, targetCoin.decimals)}–$${fmtPrice(sd.bearOB.high, targetCoin.decimals)}`;
+        : `<b>📊 ${targetCoin.pair} Full 30-Engine + FA Breakdown (${prof.label}):</b><br/>
+           • <b>Verdict:</b> <b>${stLabel}</b> (${ta.compositeScore}% Composite | 75%+ = Strong)<br/>
+           • <b>30 Engines:</b> <b>${ta.aligned}/30</b> (Inst ${ta.instAligned}/18 + Tech ${ta.techAligned}/12) + <b>FA ${ta.faPoints}/60</b><br/>
+           • <b>Holding Time (${prof.label}):</b> TP1 ${prof.holdTp1.en} | TP2 ${prof.holdTp2.en}<br/>
+           • <b>Liquidity Zones:</b> ${liqLine}`;
     }
 
     function updateBotBadge() {
@@ -3611,19 +3784,22 @@
         ? 'inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-mono font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
         : 'inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30';
 
-      if (a.signal === 'BUY') {
-        card.className = 'rounded-2xl p-3.5 sm:p-4 border-2 border-emerald-500/55 bg-gradient-to-br from-emerald-950/45 via-[#0f1626] to-[#0b1220] shadow-xl shadow-emerald-950/30';
-        headline.innerHTML = `<span class="text-emerald-400">✅ CONFIRMED LONG (BUY)</span> — ${coin.pair} <span class="text-xs font-mono text-emerald-300">(${state.timeframe.toUpperCase()} • ${a.tier})</span>`;
+      const st = a.signalStrength || 'WAIT';
+      if (st === 'STRONG_LONG' || st === 'NORMAL_LONG') {
+        const isStr = st === 'STRONG_LONG';
+        card.className = `rounded-2xl p-3.5 sm:p-4 border-2 ${isStr ? 'border-emerald-400/75' : 'border-emerald-500/45'} bg-gradient-to-br from-emerald-950/45 via-[#0f1626] to-[#0b1220] shadow-xl shadow-emerald-950/30`;
+        headline.innerHTML = `<span class="text-emerald-400">${isStr ? '🔥 STRONG LONG (ELITE BUY)' : '✅ NORMAL LONG (BUY)'}</span> — ${coin.pair} <span class="text-xs font-mono text-emerald-300">(${state.timeframe.toUpperCase()} • ${a.tier})</span>`;
         sub.textContent = isSi
-          ? `සියලුම ක්‍රම 24න් ${a.aligned}ක් (Institutional ${a.instAligned}/12 + Indicators ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60) ඒකාබද්ධව තහවුරු වූ LONG අවස්ථාවකි.`
-          : `Unified confirmation across ${a.aligned}/24 engines (Inst ${a.instAligned}/12 + Tech ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60).`;
+          ? `සියලුම එන්ජින් 30න් ${a.aligned}ක් (Institutional ${a.instAligned}/18 + Indicators ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60) ඒකාබද්ධව තහවුරු වූ ${isStr ? 'STRONG LONG' : 'NORMAL LONG'} අවස්ථාවකි.`
+          : `Unified ${isStr ? 'STRONG LONG' : 'NORMAL LONG'} across ${a.aligned}/30 engines (Inst ${a.instAligned}/18 + Tech ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60).`;
         pill.className = 'px-3 py-1.5 rounded-xl font-mono text-sm font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/45';
-      } else if (a.signal === 'SELL') {
-        card.className = 'rounded-2xl p-3.5 sm:p-4 border-2 border-rose-500/55 bg-gradient-to-br from-rose-950/45 via-[#0f1626] to-[#0b1220] shadow-xl shadow-rose-950/30';
-        headline.innerHTML = `<span class="text-rose-400">🔻 CONFIRMED SHORT (SELL)</span> — ${coin.pair} <span class="text-xs font-mono text-rose-300">(${state.timeframe.toUpperCase()} • ${a.tier})</span>`;
+      } else if (st === 'STRONG_SHORT' || st === 'NORMAL_SHORT') {
+        const isStr = st === 'STRONG_SHORT';
+        card.className = `rounded-2xl p-3.5 sm:p-4 border-2 ${isStr ? 'border-rose-400/75' : 'border-rose-500/45'} bg-gradient-to-br from-rose-950/45 via-[#0f1626] to-[#0b1220] shadow-xl shadow-rose-950/30`;
+        headline.innerHTML = `<span class="text-rose-400">${isStr ? '🔥 STRONG SHORT (ELITE SELL)' : '🔻 NORMAL SHORT (SELL)'}</span> — ${coin.pair} <span class="text-xs font-mono text-rose-300">(${state.timeframe.toUpperCase()} • ${a.tier})</span>`;
         sub.textContent = isSi
-          ? `සියලුම ක්‍රම 24න් ${a.aligned}ක් (Institutional ${a.instAligned}/12 + Indicators ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60) ඒකාබද්ධව තහවුරු වූ SHORT අවස්ථාවකි.`
-          : `Unified confirmation across ${a.aligned}/24 engines (Inst ${a.instAligned}/12 + Tech ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60).`;
+          ? `සියලුම එන්ජින් 30න් ${a.aligned}ක් (Institutional ${a.instAligned}/18 + Indicators ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60) ඒකාබද්ධව තහවුරු වූ ${isStr ? 'STRONG SHORT' : 'NORMAL SHORT'} අවස්ථාවකි.`
+          : `Unified ${isStr ? 'STRONG SHORT' : 'NORMAL SHORT'} across ${a.aligned}/30 engines (Inst ${a.instAligned}/18 + Tech ${a.techAligned}/12) + Deep SMC + 60% FA (${a.faPoints}/60).`;
         pill.className = 'px-3 py-1.5 rounded-xl font-mono text-sm font-extrabold bg-rose-500/20 text-rose-300 border border-rose-500/45';
       } else {
         card.className = 'rounded-2xl p-3.5 sm:p-4 border border-slate-700/90 bg-gradient-to-br from-[#131d33] via-[#0f1626] to-[#0b1220] shadow-lg';
@@ -3633,7 +3809,7 @@
       }
       pill.textContent = `${a.compositeScore} / 100`;
 
-      document.getElementById('mvInstVal').textContent = `${a.instAligned} / 12 (${a.rawBias === 'BUY' ? 'LONG' : 'SHORT'})`;
+      document.getElementById('mvInstVal').textContent = `${a.instAligned} / 18 (${a.rawBias === 'BUY' ? 'LONG' : 'SHORT'})`;
       document.getElementById('mvTechVal').textContent = `${a.techAligned} / 12 (${a.rawBias === 'BUY' ? 'LONG' : 'SHORT'})`;
       const smcMethod = (a.methods || []).find(m => m.key === 'SMC');
       document.getElementById('mvSmcVal').textContent = smcMethod ? (smcMethod.status === 'BUY' ? 'BULLISH OB' : smcMethod.status === 'SELL' ? 'BEARISH OB' : 'NEUTRAL') : 'ACTIVE';
@@ -3646,12 +3822,20 @@
       document.getElementById('mvTp1Price').textContent = `$${fmtPrice(lv.tp1, coin.decimals)}`;
       document.getElementById('mvTp2Price').textContent = `$${fmtPrice(lv.tp2, coin.decimals)}`;
       document.getElementById('mvTp3Price').textContent = `$${fmtPrice(lv.tp3, coin.decimals)}`;
+      const tpProf = TF_PROFILES[state.timeframe] || TF_PROFILES['1h'];
+      const h1El = document.getElementById('mvTp1Hold');
+      const h2El = document.getElementById('mvTp2Hold');
+      const h3El = document.getElementById('mvTp3Hold');
+      if (h1El) h1El.textContent = '⏱ ' + (isSi ? tpProf.holdTp1.si : tpProf.holdTp1.en);
+      if (h2El) h2El.textContent = '⏱ ' + (isSi ? tpProf.holdTp2.si : tpProf.holdTp2.en);
+      if (h3El) h3El.textContent = '⏱ ' + (isSi ? tpProf.holdTp3.si : tpProf.holdTp3.en);
 
       const gatesEl = document.getElementById('mvConfirmationGates');
       if (gatesEl) {
+        const minInstReq = Math.min(18, Math.max(9, Math.round(state.minConfluence * 0.55)));
         const gates = [
-          { ok: a.aligned >= state.minConfluence, label: `24-Engine (${a.aligned}/${state.minConfluence}+)` },
-          { ok: a.instAligned >= 7, label: `Inst. (${a.instAligned}/12)` },
+          { ok: a.aligned >= state.minConfluence, label: `30-Engine (${a.aligned}/${state.minConfluence}+)` },
+          { ok: a.instAligned >= minInstReq, label: `Inst. (${a.instAligned}/18)` },
           { ok: !!a.htfAligned, label: `HTF EMA-100 (${a.htfTrend === 'BUY' ? 'BULL' : 'BEAR'})` },
           { ok: !a.faHardBlockEn && a.faPoints >= 22, label: `60% FA (${a.faPoints}/60)` },
           { ok: state.liveMode === 'LIVE', label: state.liveMode === 'LIVE' ? 'Live Exchange OHLCV+Vol' : 'Offline Sim (Sync Needed)' },
@@ -3661,6 +3845,35 @@
             ${g.ok ? '✓' : '○'} ${g.label}
           </span>
         `).join('');
+      }
+
+      // Populate Liquidity Sweep & Stop-Hunt Shield Box
+      const liqBox = document.getElementById('liqSweepGuardBox');
+      if (liqBox && a.liqSweep) {
+        const ls = a.liqSweep;
+        const lev = parseFloat(document.getElementById('leverageInput')?.value) || 5;
+        const marginMode = document.getElementById('marginModeInput')?.value || 'ISOLATED';
+        const isSellDir = dir === 'SELL';
+        const trapPoolPrice = isSellDir ? ls.abovePrice : ls.belowPrice;
+        const trapDistPct = isSellDir ? ls.abovePct : ls.belowPct;
+        const alreadySwept = isSellDir ? ls.sweptHighRecently : ls.sweptLowRecently;
+        const highLevRisk = lev >= 15 && trapDistPct > 0.3 && trapDistPct <= 5.5;
+        if (alreadySwept) {
+          liqBox.className = 'mt-2.5 p-2.5 rounded-xl bg-emerald-950/35 border border-emerald-500/40 text-[11px] leading-snug text-emerald-200';
+          liqBox.innerHTML = isSi
+            ? `🛡️ <b>Liquidity Sweep Shield:</b> මෑත කැන්ඩල් වලදී ${isSellDir ? 'ඉහළ (Buy-Side)' : 'පහළ (Sell-Side)'} Liquidity Sweep එක දැනටමත් සිදු වී ඇත — Stop-Hunt අවදානම අඩුයි. (${marginMode} ${lev}x)`
+            : `🛡️ <b>Liquidity Sweep Shield:</b> Recent ${isSellDir ? 'Buy-Side' : 'Sell-Side'} liquidity sweep already executed — lower immediate stop-hunt risk. (${marginMode} ${lev}x)`;
+        } else if (trapDistPct > 0.25 && trapDistPct <= 3.8) {
+          liqBox.className = 'mt-2.5 p-2.5 rounded-xl bg-rose-950/40 border border-rose-500/45 text-[11px] leading-snug text-rose-200';
+          liqBox.innerHTML = isSi
+            ? `⚠️ <b>Liquidity Hunt අනතුරු ඇඟවීම (${isSellDir ? 'SHORT' : 'LONG'}):</b> මිලට ${isSellDir ? 'ඉහළින්' : 'පහළින්'} <b class="font-mono text-white">$${fmtPrice(trapPoolPrice, coin.decimals)} (${isSellDir ? '+' : '-'}${trapDistPct.toFixed(2)}%)</b> අසල Liquidity Pool එකක් ඇත! Market Price එකෙන් ${lev}x ${marginMode} දැමුවහොත් එය Sweep කිරීමට ගොස් Liquidate විය හැකියි — <b>Trigger/Limit Entry</b> භාවිතා කර SL එක ඊට පිටතින් තබන්න.`
+            : `⚠️ <b>Liquidity Hunt Alert (${isSellDir ? 'SHORT' : 'LONG'}):</b> Un-swept liquidity sits ${isSellDir ? 'above' : 'below'} at <b class="font-mono text-white">$${fmtPrice(trapPoolPrice, coin.decimals)} (${isSellDir ? '+' : '-'}${trapDistPct.toFixed(2)}%)</b>. Avoid chasing Market Entry at ${lev}x ${marginMode} — prefer a <b>Trigger/Limit Entry</b> near the sweep or widen SL safely.`;
+        } else {
+          liqBox.className = 'mt-2.5 p-2.5 rounded-xl bg-[#090e1a] border border-amber-500/30 text-[11px] leading-snug text-slate-300';
+          liqBox.innerHTML = isSi
+            ? `🧲 <b>Liquidity Map:</b> ඉහළ Pool <b class="font-mono text-rose-300">$${fmtPrice(ls.abovePrice, coin.decimals)} (+${ls.abovePct.toFixed(2)}%)</b> • පහළ Pool <b class="font-mono text-emerald-300">$${fmtPrice(ls.belowPrice, coin.decimals)} (-${ls.belowPct.toFixed(2)}%)</b>${highLevRisk ? ` • ⚠️ ${lev}x ${marginMode} අධි-අවදානම්!` : ''}`
+            : `🧲 <b>Liquidity Map:</b> Above Pool <b class="font-mono text-rose-300">$${fmtPrice(ls.abovePrice, coin.decimals)} (+${ls.abovePct.toFixed(2)}%)</b> • Below Pool <b class="font-mono text-emerald-300">$${fmtPrice(ls.belowPrice, coin.decimals)} (-${ls.belowPct.toFixed(2)}%)</b>${highLevRisk ? ` • ⚠️ High risk at ${lev}x ${marginMode}` : ''}`;
+        }
       }
 
       const roughBadge = document.getElementById('faRoughSignalBadge');
@@ -3733,6 +3946,9 @@
         { num: '10', name: 'Donald Trump, Elon Musk & BlackRock ETF', url: 'https://www.coindesk.com/', color: 'amber',
           ruleSi: 'BlackRock IBIT ETF Inflows සහ Pro-Crypto ප්‍රතිපත්ති = Macro LONG. ETF Outflows = SHORT. Elon Musk Meme Hype Spikes Resistance හිදී 90%ක්ම නැවත පහළ වැටෙන බැවින් Fade SHORT අවධානයෙන් බලන්න.',
           ruleEn: 'BlackRock IBIT inflows & pro-crypto policy drive Macro LONG; outflows pressure SHORT. Elon meme spikes at resistance often retrace (Fade SHORT).' },
+        { num: '11', name: 'Plan B Stock-to-Flow (S2F) & YouTube Filter', url: 'https://charts.bitbo.io/stock-to-flow/', color: 'emerald',
+          ruleSi: 'S2F = Stock (සංසරණ ~19.7M BTC) ÷ Flow (වාර්ෂික නව සැපයුම). සෑම වසර 4කට වරක් Halving නිසා S2F දෙගුණ වේ — මෙය දිගුකාලීන Macro Spot/Cycle දිශාවට මිස 1H/4H ට්‍රේඩ් වලට තනිවම නොගන්න (Demand සාධක Coinglass/TA සමඟ බලන්න). YouTube හි "1000x / URGENT BUY" Clickbait, Sponsored Shilling සහ Copy-Trading Signals වලින් වළකින්න.',
+          ruleEn: 'S2F = Stock (~19.7M BTC) ÷ Flow (annual new supply). Halving every 4 years doubles scarcity — use strictly as a Macro Spot/Cycle compass alongside Demand/Coinglass/TA, never alone on 1H/4H. Filter out YouTube Clickbait ("1000x"), Sponsored Shills, and Copy-Trade Signals.' },
       ];
 
       grid.innerHTML = sources.map(s => `
@@ -3756,7 +3972,9 @@
     function openFaStudyPage(open) {
       const mainEl = document.getElementById('dashboardMainView');
       const studyEl = document.getElementById('faStudyPage');
+      const discEl = document.getElementById('coinDiscoveryPage');
       if (!mainEl || !studyEl) return;
+      if (discEl) discEl.classList.add('hidden');
       if (open) {
         renderFaStudyPage();
         mainEl.classList.add('hidden');
@@ -3769,6 +3987,175 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
       if (window.lucide) lucide.createIcons();
+    }
+
+    async function loadDailyTop30Coins() {
+      const statusEl = document.getElementById('discoveryStatusLine');
+      if (statusEl) statusEl.textContent = 'Scanning live Binance Futures & Top-20 CMC liquidity...';
+      const fallback30 = [
+        { id: 'BTC', price: 44130, change: 4.8, volM: 18500 }, { id: 'ETH', price: 2365, change: 6.2, volM: 9400 },
+        { id: 'SOL', price: 136.8, change: 9.4, volM: 4200 }, { id: 'BNB', price: 542.4, change: 3.1, volM: 1600 },
+        { id: 'XRP', price: 1.418, change: 7.5, volM: 2900 }, { id: 'SUI', price: 2.164, change: 11.8, volM: 1450 },
+        { id: 'DOGE', price: 0.1832, change: -6.4, volM: 1900 }, { id: 'ADA', price: 0.621, change: 5.1, volM: 780 },
+        { id: 'AVAX', price: 26.15, change: 8.2, volM: 690 }, { id: 'LINK', price: 14.72, change: 10.3, volM: 610 },
+        { id: 'TON', price: 4.105, change: -5.8, volM: 480 }, { id: 'NEAR', price: 3.815, change: 12.1, volM: 520 },
+        { id: 'DOT', price: 5.42, change: -7.1, volM: 390 }, { id: 'LTC', price: 82.5, change: 4.4, volM: 510 },
+        { id: 'BCH', price: 388.0, change: 6.7, volM: 440 }, { id: 'UNI', price: 8.95, change: 7.9, volM: 360 },
+        { id: 'AAVE', price: 194.2, change: 13.4, volM: 410 }, { id: 'APT', price: 7.85, change: -8.3, volM: 380 },
+        { id: 'ARB', price: 0.681, change: -6.9, volM: 340 }, { id: 'OP', price: 1.412, change: 8.6, volM: 310 },
+        { id: 'INJ', price: 18.25, change: 14.2, volM: 295 }, { id: 'RENDER', price: 5.41, change: 11.0, volM: 280 },
+        { id: 'WLD', price: 1.805, change: -9.5, volM: 320 }, { id: 'TIA', price: 4.92, change: 15.1, volM: 270 },
+        { id: 'ONDO', price: 1.18, change: 9.8, volM: 260 }, { id: 'FET', price: 1.32, change: 10.5, volM: 250 },
+        { id: 'SEI', price: 0.445, change: -7.6, volM: 240 }, { id: 'TAO', price: 412.0, change: 12.7, volM: 230 },
+        { id: 'ALGO', price: 0.2465, change: 6.5, volM: 210 }, { id: 'HBAR', price: 0.195, change: -5.4, volM: 205 },
+      ];
+      let liveItems = [];
+      try {
+        const res = await fetchWithTimeout('https://fapi.binance.com/fapi/v1/ticker/24hr', 4500);
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) {
+            liveItems = data
+              .filter(d => d.symbol && d.symbol.endsWith('USDT') && !d.symbol.includes('_') && (+d.quoteVolume) >= 35000000)
+              .map(d => ({
+                id: d.symbol.replace(/USDT$/, ''),
+                price: +d.lastPrice,
+                change: +d.priceChangePercent,
+                volM: Math.round((+d.quoteVolume) / 1e6),
+              }))
+              .filter(d => d.price > 0 && Math.abs(d.change) <= 35)
+              .sort((a, b) => {
+                const aSweet = (a.change >= 4 && a.change <= 18) || (a.change <= -4 && a.change >= -15) ? 1 : 0;
+                const bSweet = (b.change >= 4 && b.change <= 18) || (b.change <= -4 && b.change >= -15) ? 1 : 0;
+                const aTop = TOP20_COINS.has(a.id) ? 1 : 0;
+                const bTop = TOP20_COINS.has(b.id) ? 1 : 0;
+                return (bSweet * 2 + bTop) - (aSweet * 2 + aTop) || (b.volM - a.volM);
+              })
+              .slice(0, 30);
+          }
+        }
+      } catch (e) {}
+
+      state.discoveryList = liveItems.length >= 15 ? liveItems : fallback30;
+      if (statusEl) {
+        statusEl.textContent = liveItems.length >= 15
+          ? `✅ Live Binance Futures Scanner: Top ${state.discoveryList.length} High-Liquidity & Sweet-Spot coins ranked (No-Trade >35% excluded).`
+          : `ℹ️ Offline Curated List: Top 30 CoinMarketCap & Momentum Futures coins ready to load.`;
+      }
+      renderCoinDiscoveryPage();
+    }
+
+    function renderCoinDiscoveryPage() {
+      const grid = document.getElementById('discoveryCoinsGrid');
+      const countEl = document.getElementById('discSelectedCount');
+      if (!grid) return;
+      let items = state.discoveryList || [];
+      if (state.discoveryTab === 'TOP20') {
+        items = items.filter(c => TOP20_COINS.has(c.id));
+      } else if (state.discoveryTab === 'SWEET') {
+        items = items.filter(c => (c.change >= 4 && c.change <= 18) || (c.change <= -4 && c.change >= -15));
+      }
+      if (countEl) countEl.textContent = state.discoverySelected.size;
+      if (!items.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-8 text-xs text-slate-400">No coins match this filter right now. Try "All Best Today (30)".</div>`;
+        return;
+      }
+      grid.innerHTML = items.map(c => {
+        const checked = state.discoverySelected.has(c.id);
+        const isTop = TOP20_COINS.has(c.id);
+        const isLongSweet = c.change >= 4 && c.change <= 18;
+        const isShortSweet = c.change <= -4 && c.change >= -15;
+        const tag = isLongSweet
+          ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/35">🟢 LONG Sweet Spot</span>'
+          : isShortSweet
+            ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-rose-500/20 text-rose-300 border border-rose-500/35">🔴 SHORT Sweet Spot</span>'
+            : isTop
+              ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-sky-500/20 text-sky-300 border border-sky-500/35">⭐ CMC Top 20</span>'
+              : '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-slate-800 text-slate-300 border border-slate-700">Liquid Futures</span>';
+        const dec = getDecimals(c.price);
+        return `
+          <div data-disc-id="${c.id}" class="disc-card cursor-pointer rounded-xl p-3 border transition flex items-center justify-between gap-2 ${checked ? 'bg-emerald-500/15 border-emerald-400/60' : 'bg-[#090e1a] border-slate-800 hover:border-slate-600'}">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="font-mono text-xs font-extrabold text-white">${c.id}/USDT</span>
+                ${tag}
+              </div>
+              <div class="text-[10px] text-slate-400 mt-1 font-mono">24h Vol: $${c.volM}M • Price: $${fmtPrice(c.price, dec)}</div>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="font-mono text-xs font-bold ${c.change >= 0 ? 'text-emerald-400' : 'text-rose-400'}">${c.change >= 0 ? '+' : ''}${c.change.toFixed(2)}%</div>
+              <div class="text-[10px] mt-0.5 ${checked ? 'text-emerald-300 font-bold' : 'text-slate-500'}">${checked ? '✓ Selected' : '+ Select'}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.disc-card').forEach(el => {
+        el.addEventListener('click', () => {
+          const id = el.getAttribute('data-disc-id');
+          if (state.discoverySelected.has(id)) state.discoverySelected.delete(id);
+          else state.discoverySelected.add(id);
+          renderCoinDiscoveryPage();
+        });
+      });
+    }
+
+    function openCoinDiscoveryPage(open) {
+      const mainEl = document.getElementById('dashboardMainView');
+      const studyEl = document.getElementById('faStudyPage');
+      const discEl = document.getElementById('coinDiscoveryPage');
+      if (!mainEl || !discEl) return;
+      if (studyEl) studyEl.classList.add('hidden');
+      if (open) {
+        mainEl.classList.add('hidden');
+        discEl.classList.remove('hidden');
+        if (!state.discoveryList.length) loadDailyTop30Coins();
+        else renderCoinDiscoveryPage();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        discEl.classList.add('hidden');
+        mainEl.classList.remove('hidden');
+        renderChart();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function applyDiscoveryCoinsToWatchlist(ids) {
+      if (!ids || !ids.length) {
+        showToast('කරුණාකර අවම වශයෙන් කොයින් 1ක් හෝ තෝරන්න.', 'warn');
+        return;
+      }
+      ids.forEach((rawId, idx) => {
+        const id = rawId.toUpperCase();
+        const existing = state.coins.find(c => c.id === id);
+        if (existing) {
+          existing.inWatchlist = true;
+        } else {
+          const discHit = state.discoveryList.find(d => d.id === id);
+          const p = discHit ? discHit.price : 10;
+          const dec = getDecimals(p);
+          const candles = generateFallbackCandles(p, idx + 3, 120);
+          const coinObj = {
+            id,
+            pair: `${id}/USDT`,
+            name: id,
+            price: p,
+            decimals: dec,
+            change: discHit ? discHit.change : 0,
+            fundingRate: 0.01,
+            inWatchlist: true,
+            candles,
+            analysis: null,
+          };
+          coinObj.analysis = evaluateFundamentals(coinObj, analyzeCandles(candles, state.minConfluence, state.timeframe));
+          state.coins.push(coinObj);
+        }
+      });
+      state.selectedCoinId = ids[0].toUpperCase();
+      openCoinDiscoveryPage(false);
+      syncAllWatchlistCandles(true);
+      showToast(`✅ කොයින් ${ids.length}ක් Watchlist එකට එකතු කර Live 30-Engine AI Scan ආරම්භ කළා!`, 'success');
     }
 
     function renderAll() {
@@ -3890,7 +4277,7 @@
 
       document.getElementById('strictnessSlider').addEventListener('input', e => {
         state.minConfluence = parseInt(e.target.value, 10);
-        document.getElementById('strictnessVal').textContent = `${state.minConfluence} / 24`;
+        document.getElementById('strictnessVal').textContent = `${state.minConfluence} / 30`;
         state.coins.forEach(c => {
           c.analysis = evaluateFundamentals(c, analyzeCandles(c.candles, state.minConfluence, state.timeframe));
         });
@@ -4161,6 +4548,43 @@
 
       const btnOpenStudy = document.getElementById('btnOpenFaStudyPage');
       if (btnOpenStudy) btnOpenStudy.addEventListener('click', () => openFaStudyPage(true));
+
+      const btnOpenDisc = document.getElementById('btnOpenCoinDiscovery');
+      if (btnOpenDisc) btnOpenDisc.addEventListener('click', () => openCoinDiscoveryPage(true));
+      const btnBackDisc = document.getElementById('btnBackFromDiscovery');
+      if (btnBackDisc) btnBackDisc.addEventListener('click', () => openCoinDiscoveryPage(false));
+      const btnRefDisc = document.getElementById('btnRefreshDiscovery');
+      if (btnRefDisc) btnRefDisc.addEventListener('click', () => loadDailyTop30Coins());
+      const btnLoadTop20 = document.getElementById('btnLoadTop20Discovery');
+      if (btnLoadTop20) {
+        btnLoadTop20.addEventListener('click', () => {
+          const topIds = (state.discoveryList || []).slice(0, 20).map(c => c.id);
+          applyDiscoveryCoinsToWatchlist(topIds);
+        });
+      }
+      const btnApplyDisc = document.getElementById('btnApplyDiscoverySelection');
+      if (btnApplyDisc) {
+        btnApplyDisc.addEventListener('click', () => {
+          applyDiscoveryCoinsToWatchlist(Array.from(state.discoverySelected));
+        });
+      }
+      document.querySelectorAll('.disc-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.discoveryTab = btn.getAttribute('data-disc-tab');
+          document.querySelectorAll('.disc-tab-btn').forEach(b => {
+            const active = b === btn;
+            b.className = active
+              ? 'disc-tab-btn px-3 py-1.5 rounded-lg bg-emerald-600 text-white transition'
+              : 'disc-tab-btn px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition';
+          });
+          renderCoinDiscoveryPage();
+        });
+      });
+
+      const levEl = document.getElementById('leverageInput');
+      if (levEl) levEl.addEventListener('change', () => { renderTimeframeGuide(); renderMasterVerdictCard(); });
+      const mmEl = document.getElementById('marginModeInput');
+      if (mmEl) mmEl.addEventListener('change', () => { renderMasterVerdictCard(); });
       const btnBackDash = document.getElementById('btnBackToDashboard');
       if (btnBackDash) btnBackDash.addEventListener('click', () => openFaStudyPage(false));
       const btnBackDashBot = document.getElementById('btnBackToDashboardBottom');
@@ -4192,8 +4616,8 @@
           const box = document.getElementById('aiBotMessages');
           if (box && box.children.length === 0) {
             appendBotMessage('bot', state.lang === 'si'
-              ? '<b>👋 ආයුබෝවන්! මම Nexus AI CapitalEdge Academy Bot.</b><br/>24-Engine Global Pro TA (40%) + වෙබ්සයිට් 10ක FA (60%) මත පදනම්ව ඔබට BUY/SELL අවස්ථා, FA Confidence පරාස සහ SL/TP විස්තර ලබා දිය හැක. පහත බොත්තම් හෝ ඕනෑම කොයින් නමක් ටයිප් කරන්න!'
-              : '<b>👋 Welcome to Nexus AI CapitalEdge Academy Bot!</b><br/>I analyze live 24-Engine TA (40%) + 10-Source FA (60%) for BUY/SELL setups, FA Confidence bands, and SL/TP levels. Tap a quick action or type any coin ticker!');
+              ? '<b>👋 ආයුබෝවන්! මම Nexus AI CapitalEdge Academy Bot.</b><br/>30-Engine Global Pro TA (40%) + වෙබ්සයිට් 11ක FA (60%) මත පදනම්ව STRONG/NORMAL එන්ට්‍රි, Liquidity කලාප, Holding Time සහ SL/TP විස්තර ලබා දිය හැක. පහත බොත්තම් හෝ ඕනෑම කොයින් නමක් ටයිප් කරන්න!'
+              : '<b>👋 Welcome to Nexus AI CapitalEdge Academy Bot!</b><br/>I analyze live 30-Engine TA (40%) + 11-Source FA (60%) for STRONG/NORMAL setups, Liquidity Sweep zones, Holding Time, and SL/TP levels. Tap a quick action or type any coin ticker!');
           }
           if (window.lucide) lucide.createIcons();
         }
